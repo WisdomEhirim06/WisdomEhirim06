@@ -8,6 +8,8 @@ I also write technical articles.
 
 **You can view my work here:** [wisdomehirim.dev](https://wisdomehirim.dev)
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=WisdomEhirim06&theme=0)](https://git-wrapped.com/profiles/WisdomEhirim06)
+
 ---
 
 ### 📁 Projects
